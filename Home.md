@@ -1,0 +1,2 @@
+Welcome to the FYUGP-BCA-PYTHON-PROGRAMMING-JAN-AUG-25 wiki!
+1. 
