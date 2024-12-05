@@ -1,1 +1,1 @@
-Attendence Rules & Data will be uploaded here
+Attendence Rules & Monthly Attendance Data will be uploaded here
